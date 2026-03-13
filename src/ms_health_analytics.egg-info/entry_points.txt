@@ -1,0 +1,2 @@
+[console_scripts]
+ms-analytics = ms_health_analytics.cli:main

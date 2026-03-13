@@ -1,0 +1,44 @@
+{
+  "random_forest": {
+    "cv_mean": 0.9099999999999999,
+    "cv_std": 0.004999999999999982,
+    "test_auc": 0.5818070818070818,
+    "classification_report": {
+      "0": {
+        "precision": 0.9191919191919192,
+        "recall": 1.0,
+        "f1-score": 0.9578947368421052,
+        "support": 91.0
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 0.1111111111111111,
+        "f1-score": 0.2,
+        "support": 9.0
+      },
+      "accuracy": 0.92,
+      "macro avg": {
+        "precision": 0.9595959595959596,
+        "recall": 0.5555555555555556,
+        "f1-score": 0.5789473684210527,
+        "support": 100.0
+      },
+      "weighted avg": {
+        "precision": 0.9264646464646465,
+        "recall": 0.92,
+        "f1-score": 0.8896842105263157,
+        "support": 100.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        91,
+        0
+      ],
+      [
+        8,
+        1
+      ]
+    ]
+  }
+}

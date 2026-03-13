@@ -1,0 +1,33 @@
+
+## how to run sample data
+python -m src.ms_health_analytics.cli load-data --garmin-data data/raw/garmin_sample.csv --hrv-data data/raw/hrv_sample.csv --run-data data/raw/run_sample.csv --health-data data/raw/health_sample.csv --output processed_demo.csv --validate
+
+## generates data for testing and verifies
+ python utilities/generate_synthetic_data.py --size 1000  
+
+ utilities/verify_generated_files.py 
+
+ ## run python test
+ pytest -q
+ pytest -q tests/test_generated_data_ci.py -q
+
+pip install -r requirements.txt
+pip install -r tests/requirements.txt
+pip install -e .
+pytest
+
+--># powershell commands for this :
+
+C:/Users/XP222SP/AppData/Local/Programs/Python/Python312/python.exe -m pip install --upgrade pip
+if (Test-Path 'requirements.txt') { & C:/Users/XP222SP/AppData/Local/Programs/Python/Python312/python.exe -m pip install -r requirements.txt } else { Write-Output 'No requirements.txt' }
+& C:/Users/XP222SP/AppData/Local/Programs/Python/Python312/python.exe -m pip install -e .
+& C:/Users/XP222SP/AppData/Local/Programs/Python/Python312/python.exe -m pytest -q
+
+
+if (Test-Path 'requirements.txt') { & C:/Users/XP222SP/AppData/Local/Programs/Python/Python312/python.exe -m pip install -r requirements.txt } else { Write-Output 'No requirements.txt' }
+## Summarized conversation history
+& C:/Users/XP222SP/AppData/Local/Programs/Python/Python312/python.exe -m pip install -e .
+
+
+
+python c:\smakryko\myHealthProject\tmp_write_models.py

@@ -1,0 +1,144 @@
+=== MS Health Analytics Results ===
+
+SUMMARY STATISTICS:
+  Total Observations: 9778
+  Total Variables: 38
+  Numeric Variables: 23
+  Categorical Variables: 15
+  Missing Data Percentage: 0.0
+  Flare Rate Percentage: 8.140724074452853
+
+DESCRIPTIVE STATISTICS:
+  heart_rate:
+    Mean: 71.93
+    Std Dev: 7.75
+    Min: 50.66, Max: 93.08
+    Normal Distribution: No
+  daily_steps:
+    Mean: 24978.95
+    Std Dev: 14449.48
+    Min: 3.00, Max: 49998.00
+    Normal Distribution: No
+  calories_burned:
+    Mean: 1809.77
+    Std Dev: 293.17
+    Min: 1009.60, Max: 2616.20
+    Normal Distribution: No
+  distance:
+    Mean: 19.21
+    Std Dev: 11.11
+    Min: 0.00, Max: 38.46
+    Normal Distribution: No
+  elevation:
+    Mean: 99.67
+    Std Dev: 57.41
+    Min: 0.00, Max: 199.00
+    Normal Distribution: No
+  energy_level:
+    Mean: 5.47
+    Std Dev: 2.86
+    Min: 1.00, Max: 10.00
+    Normal Distribution: No
+  stress_score:
+    Mean: 49.93
+    Std Dev: 28.90
+    Min: 0.00, Max: 99.00
+    Normal Distribution: No
+  body_temperature:
+    Mean: 98.59
+    Std Dev: 0.58
+    Min: 97.00, Max: 100.19
+    Normal Distribution: No
+  hour_of_day:
+    Mean: 11.49
+    Std Dev: 6.92
+    Min: 0.00, Max: 23.00
+    Normal Distribution: No
+  day_of_week:
+    Mean: 3.00
+    Std Dev: 1.99
+    Min: 0.00, Max: 6.00
+    Normal Distribution: No
+  weight:
+    Mean: 72.50
+    Std Dev: 0.62
+    Min: 70.60, Max: 74.30
+    Normal Distribution: No
+  blood_pressure_systolic:
+    Mean: 124.71
+    Std Dev: 8.61
+    Min: 110.00, Max: 139.00
+    Normal Distribution: No
+  blood_pressure_diastolic:
+    Mean: 79.15
+    Std Dev: 5.85
+    Min: 70.00, Max: 89.00
+    Normal Distribution: No
+  sleep_duration:
+    Mean: 6.99
+    Std Dev: 1.20
+    Min: 4.04, Max: 10.72
+    Normal Distribution: No
+  sleep_quality:
+    Mean: 5.36
+    Std Dev: 2.96
+    Min: 1.00, Max: 10.00
+    Normal Distribution: No
+  flare_risk:
+    Mean: 0.08
+    Std Dev: 0.27
+    Min: 0.00, Max: 1.00
+    Normal Distribution: No
+  hrv_rmssd:
+    Mean: 34.89
+    Std Dev: 9.89
+    Min: 5.00, Max: 72.52
+    Normal Distribution: Yes
+  hrv_sdnn:
+    Mean: 44.87
+    Std Dev: 11.83
+    Min: 10.00, Max: 92.20
+    Normal Distribution: No
+  quality_score:
+    Mean: 0.85
+    Std Dev: 0.09
+    Min: 0.70, Max: 1.00
+    Normal Distribution: No
+  distance_km:
+    Mean: 5.93
+    Std Dev: 2.81
+    Min: 0.50, Max: 13.89
+    Normal Distribution: No
+  elevation_gain:
+    Mean: 408.60
+    Std Dev: 230.87
+    Min: 0.00, Max: 799.00
+    Normal Distribution: No
+  avg_heart_rate:
+    Mean: 149.82
+    Std Dev: 7.78
+    Min: 128.50, Max: 171.40
+    Normal Distribution: No
+  calories_burned_running:
+    Mean: 355.57
+    Std Dev: 168.49
+    Min: 30.00, Max: 833.00
+    Normal Distribution: No
+
+SIGNIFICANT CORRELATIONS:
+  daily_steps ↔ distance: 1.000
+  distance_km ↔ calories_burned_running: 1.000
+  blood_pressure_systolic ↔ flare_risk: 0.142
+  weight ↔ blood_pressure_diastolic: 0.111
+  blood_pressure_systolic ↔ blood_pressure_diastolic: 0.101
+  blood_pressure_systolic ↔ sleep_quality: -0.096
+  blood_pressure_diastolic ↔ sleep_quality: -0.079
+  day_of_week ↔ blood_pressure_systolic: -0.073
+  blood_pressure_systolic ↔ sleep_duration: -0.070
+  blood_pressure_diastolic ↔ sleep_duration: -0.062
+
+FLARE RISK FACTORS:
+  day_of_week: Lower during flares (p=0.000)
+  blood_pressure_systolic: Higher during flares (p=0.000)
+  blood_pressure_diastolic: Higher during flares (p=0.001)
+  sleep_quality: Lower during flares (p=0.001)
